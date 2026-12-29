@@ -1,0 +1,17 @@
+data/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.log
+*.lock
+.env
+.env.*
+credentials*.json
+client_secret*.json
+token*.json
+candidate_profile.json
+*.pdf
+*.docx
+*.xlsx
+.venv/

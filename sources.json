@@ -1,0 +1,4 @@
+{"sources":[
+ {"key":"fixture-ats","label":"Synthetic ATS export","kind":"json","path":"fixtures/ats.json","authoritative_snapshot":true},
+ {"key":"fixture-board","label":"Synthetic job board export","kind":"json","path":"fixtures/board.json","authoritative_snapshot":false}
+]}

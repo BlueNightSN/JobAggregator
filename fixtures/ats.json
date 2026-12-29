@@ -1,0 +1,5 @@
+{"terminal":true,"advertised_total":3,"rows":[
+ {"listing_id":"a1","employer":"Example Robotics","employer_key":"example-robotics","requisition_id":"REQ-1","title":"Systems Engineer","url":"https://example.com/jobs/1","location":"Tel Aviv"},
+ {"listing_id":"a2","employer":"Example Robotics","employer_key":"example-robotics","requisition_id":"REQ-2","title":"Test Engineer","url":"https://example.com/jobs/2","location":"Germany"},
+ {"listing_id":"a3","employer":"Example Robotics","employer_key":"example-robotics","requisition_id":"REQ-3","title":"Office Assistant","url":"https://example.com/jobs/3","location":"Remote"}
+]}

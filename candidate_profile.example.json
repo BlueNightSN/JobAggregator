@@ -1,0 +1,19 @@
+{
+  "facts": {
+    "degree": "Fictional example: bachelor degree in computer science; not a student.",
+    "cpp": "Coursework in C++ and a small console application; no professional C++ experience.",
+    "network": "Introductory TCP/IP coursework.",
+    "security": "Introductory security coursework.",
+    "development": "Classroom JavaScript project, no paid development experience.",
+    "telemetry": "Example student project analyzing application logs.",
+    "local_ai": "Example local model experiment, not production experience.",
+    "ai_coding": "Example experience reviewing code written with coding assistants.",
+    "java": "Introductory Java coursework.",
+    "data_api": "Example SQL coursework and simple HTTP API project.",
+    "fundamentals": "Coursework in data structures and object-oriented programming.",
+    "tools": "Example Python, Git, and Linux project skills.",
+    "goals": "Entry-level software development and test automation."
+  },
+  "professional_months": 0,
+  "gpa_out_of_100": null
+}
